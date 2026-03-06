@@ -1,9 +1,10 @@
 label branch_data:
+    $ current_track = "data"
 
     stop music fadeout 1.0
-    play music "audio/music/data_theme.ogg" fadein 1.0
+    play music audio.music_data fadein 1.0
 
-    scene bg data_lab
+    scene bg data_lab  at bg_full
     with fade
 
     show mira neutral at left
@@ -28,7 +29,7 @@ label branch_data:
 
     if choice == "clean":
         $ score_logic += 1
-        show oleg smile at right
+        show oleg at right
         oleg "Отлично. Подготовка данных — самый важный этап анализа."
 
     elif choice == "model":
@@ -54,7 +55,7 @@ label branch_data:
     if choice == "visual":
         $ score_logic += 1
         $ score_team += 1
-        show oleg smile at right
+        show oleg at right
         oleg "Отлично. Хорошая визуализация помогает людям понимать данные."
 
     elif choice == "table":

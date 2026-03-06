@@ -1,16 +1,12 @@
 # branch_games.rpy
 
 label branch_games:
-
+    $ current_track = "games"
     stop music fadeout 1.0
 
-    # Если bg gamedev ещё нет — замени на bg lab.
-    scene bg gamedev
+    scene bg gamedev at bg_full
     with fade
-
-    # Музыку для games можно добавить позже (audio.music_games).
-    # Пока можно оставить тишину или потом подключим трек.
-
+    play music audio.music_games fadein 1.0
     show mira neutral at left
     show art neutral at right
 

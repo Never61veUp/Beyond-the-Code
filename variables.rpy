@@ -1,5 +1,6 @@
-default motivation = None       # "interest" / "money" / "parents"
-default track = None            # "web" / "mobile" / "games" / "data"
+default motivation = None
+default track = None
+default current_track = None
 
 default score_logic = 0
 default score_team = 0

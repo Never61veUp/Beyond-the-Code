@@ -1,9 +1,10 @@
 # branch_mobile.rpy
 
 label branch_mobile:
+    $ current_track = "mobile"
 
     stop music fadeout 1.0
-    scene bg mobile_lab
+    scene bg mobile_lab  at bg_full
     with fade
 
     play music audio.music_mobile fadein 1.0
@@ -19,7 +20,6 @@ label branch_mobile:
     # -------------------------
     # Мини-задание 1
     # -------------------------
-    play sound "audio/sfx/tap.wav"
 
     n "Мини-задание: сделать регистрацию простой, но безопасной."
 

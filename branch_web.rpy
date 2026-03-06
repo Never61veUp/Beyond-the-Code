@@ -1,8 +1,9 @@
-# branch_web.rpy
+﻿# branch_web.rpy
 
 label branch_web:
+    $ current_track = "web"
 
-    scene bg coworking
+    scene bg coworking  at bg_full
     with fade
     stop music fadeout 1.0
     play music audio.music_web fadein 1.0

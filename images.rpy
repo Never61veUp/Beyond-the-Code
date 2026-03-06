@@ -18,7 +18,12 @@ image kir confident = "images/characters/kirill_confident.png"
 
 image teach neutral = "images/characters/teacher_neutral.png"
 
-image hr friendly = "images/characters/hr_friendly.png"
+image hr = "images/characters/hr_friendly.png"
 
-image oleg neutral = "images/characters/oleg_neutral.png"
-image art neutral = "images/characters/artem_neutral.png"
+image oleg neutral:
+    "images/characters/oleg_neutral.png"
+    zoom 0.5
+
+image art neutral:
+    "images/characters/artem_neutral.png"
+    zoom 0.5

@@ -2,9 +2,8 @@
 
 label scene_prologue:
 
-    scene bg entrance
+    scene bg entrance at bg_full
     with fade
-    play music audio.music_uni fadein 1.0
 
     n "Перед тобой здание университета. В руках — буклет, в голове — вопросы."
     you "Сейчас зайду — и либо вдохну полной грудью, либо захочу сбежать."
@@ -37,7 +36,7 @@ label scene_prologue:
 
 label scene_hall:
 
-    scene bg hall
+    scene bg hall at bg_full
     with fade
 
     show mira smile at center
@@ -50,16 +49,12 @@ label scene_hall:
 
     $ choice = renpy.display_menu([
         ("Да, пожалуйста. Я немного потерялся(ась).", 1),
-        ("Я сам(а) посмотрю.", 2),
-        ("Если честно... я сомневаюсь.", 3),
+        ("Если честно... я сомневаюсь.", 2),
     ])
 
     if choice == 1:
         $ score_curiosity += 1
         mira "Отлично! Тогда начнём с лаборатории. Там самое понятное."
-    elif choice == 2:
-        $ stress += 1
-        mira "Окей. Но если что — я рядом. Иногда «сам» = «потом жалею, что не спросил»."
     else:
         $ stress += 1
         mira "Сомневаться — нормально. Давай просто посмотрим, без обещаний."
@@ -82,7 +77,7 @@ label scene_hall:
 
 label scene_lecture:
 
-    scene bg lecture
+    scene bg lecture  at bg_full
     with fade
 
     show teach neutral at center
@@ -116,11 +111,11 @@ label scene_lecture:
 
 
 label scene_lab:
-    scene bg lab
+    scene bg lab  at bg_full
     with fade
 
     show mira neutral at left
-    show kir neutral at right
+    show kir neutral at right_zoom
 
     n "Компьютерная лаборатория. На экране — простые схемы и кусочки кода."
     mira "Смотри: это как рецепт. Перепутал шаги — результат непредсказуем."
@@ -143,6 +138,6 @@ label scene_lab:
         $ stress += 1
         kir "Даже если ты один — ты общаешься с заказчиком и с будущим собой."
 
-    mira "Теперь самое интересное: выбирай трек. Потом, если захочешь, глянем ещё один."
+    mira "Теперь самое интересное: выбирай трек."
 
     jump choose_track
