@@ -1,6 +1,6 @@
 ﻿label final_scene:
 
-    scene bg hall at bg_full
+    scene bg coffe at bg_full
     show hr
 
     hr "Я посмотрела на решения, которые ты принимал(а)."
@@ -40,7 +40,7 @@
 
 label ending_web:
 
-    scene bg hall at bg_full
+    scene bg coffe at bg_full
     show hr
 
     hr "Похоже, тебе подходит веб-разработка."
@@ -65,7 +65,7 @@ label ending_web:
 
 label ending_mobile:
 
-    scene bg hall at bg_full
+    scene bg coffe at bg_full
     show hr
 
     hr "Похоже, тебе подходит мобильная разработка."
@@ -90,7 +90,7 @@ label ending_mobile:
 
 label ending_games:
 
-    scene bg hall at bg_full
+    scene bg coffe at bg_full
     show hr
 
     hr "Судя по твоим решениям, тебя заинтересовала разработка игр."
@@ -115,7 +115,7 @@ label ending_games:
 
 label ending_data:
 
-    scene bg hall at bg_full
+    scene bg coffe at bg_full
     show hr
 
     hr "Тебе подходит направление анализа данных."
@@ -137,7 +137,7 @@ label ending_data:
 
 label ending_explore:
 
-    scene bg hall at bg_full
+    scene bg coffe at bg_full
     show hr
 
     hr "Похоже, ты пока исследуешь разные направления."

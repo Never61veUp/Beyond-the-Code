@@ -1,4 +1,4 @@
-define n = Character(None)  # narrator
+define n = Character(None)
 
 define you = Character("Ты")
 
@@ -10,3 +10,5 @@ define teach = Character("Андрей Сергеевич")
 define hr = Character("Елена (HR)")
 define par = Character("Родитель")
 define oleg = Character("Олег")
+
+define lina = Character("Лина")

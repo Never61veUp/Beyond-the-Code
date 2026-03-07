@@ -29,3 +29,8 @@ transform right_zoom:
     xalign 0.75
     yalign 1.0
     zoom 1.5
+
+transform phone:
+    xalign 1.0
+    yalign 1.0
+    zoom 0.5

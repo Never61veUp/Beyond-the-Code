@@ -9,3 +9,4 @@ define audio.music_data = "audio/music/sonican-lo-fi-music-loop-sentimental-jazz
 # --- SFX ---
 define audio.sfx_click = "audio/sfx/click.ogg"
 define audio.sfx_notify = "audio/sfx/notify.ogg"
+define audio.sfx_phone = "audio/sfx/phone.mp3"
